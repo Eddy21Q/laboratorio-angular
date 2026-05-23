@@ -1,0 +1,38 @@
+.tarjeta {
+ background-color: #f0f4ff;
+ border: 2px solid #2E75B6;
+ border-radius: 10px;
+ padding: 20px;
+ max-width: 450px;
+ margin: 30px auto;
+ font-family: Arial, sans-serif;
+ text-align: center;
+}
+.tarjeta h1 { color: #2E75B6; }
+button {
+ background-color: #2E75B6;
+ color: white;
+ border: none;
+ padding: 10px 15px;
+ border-radius: 5px;
+ cursor: pointer;
+}
+button:hover { background-color: #1f4e79; }
+.mensaje {
+ margin-top: 15px;
+ font-weight: bold;
+ color: #1f4e79;
+}
+.bienvenida {
+ text-align: center;
+ margin-top: 20px;
+ font-family: Arial, sans-serif;
+}
+input {
+ padding: 8px;
+ font-size: 16px;
+ border: 1px solid #ccc;
+ border-radius: 5px;
+ width: 100%;
+ max-width: 300px;
+}

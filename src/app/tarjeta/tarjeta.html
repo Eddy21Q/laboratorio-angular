@@ -1,0 +1,18 @@
+<div class="tarjeta">
+ <h1>Tarjeta de Presentacion</h1>
+ <p>Nombre: {{ estudiante.nombreCompleto }}</p>
+ <p>Carnet: {{ estudiante.carnet }}</p>
+ <p>Carrera: {{ estudiante.carrera }}</p>
+ <p>Universidad: {{ estudiante.universidad }}</p>
+ <button (click)="mostrarMensaje()">Mostrar mensaje</button>
+ <p class="mensaje" *ngIf="mensaje">{{ mensaje }}</p>
+</div>
+<div class="bienvenida">
+ <h2>Prueba el Two-Way Data Binding</h2>
+ <p>Escribe tu nombre:</p>
+ <input type="text" [(ngModel)]="nombreVisitante"
+ placeholder="Escribe tu nombre...">
+ <p *ngIf="nombreVisitante">
+ Hola, {{ nombreVisitante }}. Bienvenido a Angular.
+ </p>
+</div>
