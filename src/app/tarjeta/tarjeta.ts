@@ -10,8 +10,8 @@ import { CommonModule } from '@angular/common';
 })
 export class TarjetaComponent {
  estudiante = {
- nombreCompleto: 'Ana Maria Lopez Castro',
- carnet: 'C2025001',
+ nombreCompleto: 'Eddy González',
+ carnet: 'C33417',
  carrera: 'Informatica Empresarial',
  universidad: 'Universidad Nacional'
  };
